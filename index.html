@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nihongo – Tamil Vazhi Japanese Kalvi</title>
+<link rel="icon" href="images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;700&family=Noto+Sans+JP:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="w nav">
+    <a class="brand" href="#top"><img src="images/logo.png" alt="Nihongo logo"><span data-i18n="brand"></span></a>
+    <nav>
+      <a href="#levels" data-i18n="n1"></a>
+      <a href="#sensei" data-i18n="n2"></a>
+      <a href="#why" data-i18n="n3"></a>
+      <a href="#reviews" data-i18n="n4"></a>
+      <a href="#contact" data-i18n="n5"></a>
+    </nav>
+    <div class="lg" role="group" aria-label="Language">
+      <button data-l="en" class="on">EN</button><button data-l="ta">தமிழ்</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="w">
+      <div class="jp" lang="ja">日本語</div>
+      <h1 data-i18n="heroT"></h1>
+      <p class="lead" data-i18n="heroP"></p>
+      <div class="cta">
+        <a class="btn" href="#levels" data-i18n="b1"></a>
+        <a class="btn o" href="#contact" data-i18n="b2"></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="levels">
+    <div class="w">
+      <h2 data-i18n="lvT"></h2>
+      <p class="sub" data-i18n="lvS"></p>
+      <div class="car">
+        <button class="ar" data-t="lv" data-d="-1" aria-label="Previous">‹</button>
+        <div class="track" id="lv"></div>
+        <button class="ar" data-t="lv" data-d="1" aria-label="Next">›</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="sensei" class="tint">
+    <div class="w sen">
+      <div class="ph"><img src="images/sensei.jpg" alt="Sensei, Founder and Lead Trainer"></div>
+      <div>
+        <h2 class="l" data-i18n="snT"></h2>
+        <!-- Replace "Sensei" below (and in the script.js dictionary) with the real name -->
+        <h3 data-i18n="snN"></h3>
+        <p class="role" data-i18n="snR"></p>
+        <p class="cred">BE ECE &nbsp;|&nbsp; JLPT N1 <span data-i18n="snJ"></span> &nbsp;|&nbsp; Qualcomm Technologies</p>
+        <a class="btn" href="tel:+919043210341">📞 90432 10341</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="why">
+    <div class="w">
+      <h2 data-i18n="whT"></h2>
+      <div class="hl">
+        <div class="box"><span>🏆</span><p data-i18n="w1"></p></div>
+        <div class="box"><span>🎓</span><p data-i18n="w2"></p></div>
+        <div class="box"><span>🕒</span><p data-i18n="w3"></p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews" class="tint">
+    <div class="w">
+      <h2 data-i18n="rvT"></h2>
+      <div class="car">
+        <button class="ar" data-t="rv" data-d="-1" aria-label="Previous">‹</button>
+        <div class="track" id="rv">
+          <!-- Fill each <p class="rt"> with a student review and <strong class="rn"> with the student name -->
+          <article class="rv"><div class="st">★★★★★</div><p class="rt"></p><strong class="rn"></strong></article>
+          <article class="rv"><div class="st">★★★★★</div><p class="rt"></p><strong class="rn"></strong></article>
+          <article class="rv"><div class="st">★★★★★</div><p class="rt"></p><strong class="rn"></strong></article>
+          <article class="rv"><div class="st">★★★★★</div><p class="rt"></p><strong class="rn"></strong></article>
+        </div>
+        <button class="ar" data-t="rv" data-d="1" aria-label="Next">›</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer id="contact">
+  <div class="w">
+    <h2 data-i18n="ctT"></h2>
+    <p class="sub" data-i18n="ctS"></p>
+    <form id="f">
+      <label><span data-i18n="fN"></span><input name="name" required></label>
+      <label><span data-i18n="fP"></span><input name="phone" type="tel" required></label>
+      <label class="full"><span data-i18n="fE"></span><input name="email" type="email"></label>
+      <label class="full"><span data-i18n="fM"></span><textarea name="message" rows="4" required></textarea></label>
+      <button class="btn full" type="submit" data-i18n="fS"></button>
+    </form>
+    <p class="copy">© 2026 Nihongo (Tamil vazhi japanese kalvi)</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
